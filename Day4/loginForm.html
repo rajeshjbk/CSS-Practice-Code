@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple-Form(Login)</title>
+    <style>
+        body{
+            background-color: #eee;
+            margin-top: 30px;
+        }
+        div{
+            width: 200px;
+            height: 200px;
+            margin: auto;
+            background:#fff;
+            padding: 20px ;
+            border-radius: 8px;
+        }
+        label{
+            font-weight: bold;
+        }
+        p{
+            font-weight: bold;
+            text-align: center;
+        }
+        #submit-button{
+            width: 198px;
+            background-color: lightgreen;
+            margin: 2px 0px;
+            border-radius: 5px;
+            color: white;
+            padding: 5px;
+        }
+        input{
+            margin:5px 0px ;
+            border-radius: 5px;
+            padding: 5px;
+            width: 185px;
+
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <p>Login</p>
+        <form action="" method="get">
+            <label for="usrname">Username</label><br>
+            <input type="text" name="usrname" id="usrname">
+            <br>
+            <label for="pwd">Password</label><br>
+            <input type="password" name="pwd" id="pwd"><br>
+            <button type="submit" id="submit-button">Login</button>
+        </form>
+    </div>
+</body>
+</html>

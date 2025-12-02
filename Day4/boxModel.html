@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo on Box Model</title>
+    <style>
+      .flexBox {
+        display: flex;
+        margin: 10px;
+      }
+      .div1 {
+        width: 120px;
+        height: 100px;
+        border: 2px solid black;
+        background-color: lightblue;
+        text-align: center;
+        padding-top: 8px;
+        margin: 10px;
+      }
+      .div2 {
+        background: lightgreen;
+        border: 2px solid black;
+        width: 90px;
+        height: 75px;
+        margin: 10px;
+        text-align: center;
+        padding: 5px;
+      }
+      .div3 {
+        width: 100px;
+        height: 120px;
+        border: 2px solid black;
+        text-align: center;
+        background-color: lightcoral;
+        padding: 10px;
+        margin: 5px 10px;
+      }
+      .div4 {
+        width: 120px;
+        height: 100px;
+        border: 2px solid black;
+        text-align: center;
+        background-color: lightgoldenrodyellow;
+        padding: 10px;
+        margin: 10px 20px;
+      }
+      .div5 {
+        width: 120px;
+        height: 100px;
+        border: 2px solid black;
+        text-align: center;
+        background-color: lightpink;
+        padding: 10px;
+        margin: 10px;
+        border-radius: 10px;
+      }
+      .div6 {
+        width: 100px;
+        height: 100px;
+        border: 2px solid black;
+        text-align: center;
+        background-color: lightcyan;
+        padding: 10px;
+        margin: 10px;
+      }
+      .div7 {
+        width: 120px;
+        height: 100px;
+        border: 2px solid black;
+        text-align: center;
+        background-image: url(./images/nature.jpeg);
+        padding: 10px;
+        margin: 10px;
+      }
+      .div8 {
+        width: 100px;
+        height: 100px;
+        border: 2px solid black;
+        text-align: center;
+        background-image: linear-gradient(red, green, blue);
+        padding: 10px;
+        margin: 10px;
+      }
+
+      .flexBox2 {
+        display: flex;
+        margin: 10px;
+      }
+      .div9 {
+        width: 140px;
+        height: 120px;
+        border: 7px solid transparent;
+        /* border-image-repeat: round;
+        border-image-slice: 10;
+        border-image-source: url(./images/nature.jpeg);
+     */
+        border-image: url(./images/nature.jpeg) 10 round;
+
+        background: #ffffff;
+        text-align: center;
+        margin: 10px;
+      }
+      .div10 {
+        width: 110px;
+        height: 100px;
+        margin: 10px;
+        border: 3px double;
+        text-align: center;
+        background: lightgoldenrodyellow;
+        padding: 10px;
+      }
+
+      .div11 {
+        width: 110px;
+        height: 100px;
+        margin: 10px;
+        border: 2px dotted;
+        text-align: center;
+        background: lightsteelblue;
+        padding: 10px;
+      }
+
+      .div12 {
+        width: 110px;
+        height: 100px;
+        margin: 10px;
+        border: 2px dashed;
+        text-align: center;
+        background: lightseagreen;
+        padding: 10px;
+      }
+
+      .div13 {
+        width: 110px;
+        height: 100px;
+        margin: 10px;
+        border: 2px solid;
+        text-align: center;
+        padding: 10px;
+        background: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .div14 {
+        width: 110px;
+        height: 100px;
+        margin: 20px 10px;
+        border: 2px solid;
+        overflow: scroll;
+        text-align: center;
+        background: lightslategray;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="flexBox">
+      <div class="div1">
+        <span>Content Box</span>
+      </div>
+
+      <div class="div2">
+        <span>Border Box</span>
+      </div>
+
+      <div class="div3">
+        <span>Padding Box</span>
+      </div>
+
+      <div class="div4">
+        <span>Margin Box</span>
+      </div>
+
+      <div class="div5">
+        <span>Rounded Box</span>
+      </div>
+
+      <div class="div6">
+        <span>Shadow Box</span>
+      </div>
+
+      <div class="div7"></div>
+
+      <div class="div8">
+        <span>Gradient Box</span>
+      </div>
+    </div>
+
+    <div class="flexBox2">
+      <div class="div9">
+        <span>Border Image Box</span>
+      </div>
+
+      <div class="div10">
+        <span>Double Border</span>
+      </div>
+
+      <div class="div11">
+        <span>Dotted Border</span>
+      </div>
+
+      <div class="div12">
+        <span>Dashed Border</span>
+      </div>
+    </div>
+
+    <div class="div13">
+      <span>Centered Text</span>
+    </div>
+
+    <div class="div14">
+      <span>Scroll Box</span>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards demo</title>
+    <link rel="stylesheet" href="">
+    <style>
+        .flex-box{
+            display: flex;
+            flex-wrap: wrap;
+             justify-content: center;
+             align-items: center;
+             height: 100vh;
+            gap: 20px;
+            /* border: 2px solid greenyellow; */
+        }
+        .flex-items{
+            width: 360px;
+            height: 420px;
+            /* border: 2px solid red; */
+            border-radius: 5px;
+            /* background-color: ; */
+            justify-content: center;
+            box-shadow: 0px 0px 5px;
+
+        }
+        img{
+            display: block;
+            margin: auto;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            width: 80px;
+            height: 80px;
+            
+        }
+        .ide-name{
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+        }
+        .rating{
+            display: flex;
+            justify-content: center;
+        }
+        .ide-desc{
+            margin: 5px 20px;
+            height: 76.8px;
+            text-align: justify; 
+            /* border: 2px solid red; */
+        }
+        a{
+            display: flex;
+            text-decoration: none;
+            border: 2px solid;
+            width: 150px;
+            height: 30px;
+            border-radius: 6px;
+            background-color: greenyellow;
+            color: #ffff;
+            margin: 20px;
+            justify-content: center;
+            padding-top: 10px;
+        }
+        .update{
+            margin-left: 20px;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="flex-box">
+        <div class="flex-items">
+            <img src="./images/vscode.png">   
+            <div class="ide-name">
+               Visual studio Code
+            </div>
+            <div class="rating">
+                4.2 | 2k ratings | Developer Tools
+            </div>
+            <div class="ide-desc">
+                Free, lightweight, extensible code for 
+                building web, desktop, and mobile application,
+                using any programming language and framework.
+            </div>
+            <div>
+                <a href="">Download</a>
+            </div>
+            <div class="update">
+                * Provided and updated by microsoft corporation
+            </div>
+        </div>
+
+        <div class="flex-items">
+            <img src="./images/visualStudio.png">  
+            <div class="ide-name">
+               Visual studio
+            </div>
+            <div class="rating">
+                4.2 | 92 ratings | Developer Tools
+            </div>
+            <div class="ide-desc">
+               A fully featured, extensible, free integrated
+               development environment with built in designer,
+               editor, debugger, profile, and Git tools for creating
+               modern cross-platform applications.
+            </div>
+            <div>
+                <a href="">Download</a>
+            </div>
+            <div class="update">
+                * Provided and updated by microsoft corporation
+            </div>
+        </div> 
+
+        <div class="flex-items">
+            <img src="./images/eclipse.png">
+            <div class="ide-name">
+               Eclipse IDE
+            </div>
+            <div class="rating">
+                4.2 | 2k ratings | Developer Tools
+            </div>
+            <div class="ide-desc">
+               Eclipse IDE is a free and open sourse software 
+               platform for Java, C/C++ and other languages. It 
+               offeres  improved tooling, extensibility, updates 
+               and community support for developers.
+            </div>
+            <div>
+                <a href="" >Download</a>
+            </div>
+            <div class="update">
+                * Developed by Eclipse Foundation
+            </div>
+        </div>
+    </div>
+</body>
+</html>

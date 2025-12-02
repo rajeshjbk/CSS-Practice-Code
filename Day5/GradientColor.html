@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gradients Demo</title>
+    <style>
+      .div1 {
+        width: 200px;
+        height: 100px;
+        /* display: flex; */
+        display: grid;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        border-radius: 5px;
+        background: linear-gradient(to right, red, yellow);
+      }
+      .div2 {
+        width: 200px;
+        height: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+         border-radius: 5px;
+        background: linear-gradient(to right,blue, Purple);
+      }
+      .div3 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 200px;
+        height: 100px;
+        border-radius: 5px;
+        color: #fff;
+        background: radial-gradient(Green, lightgreen);
+      }
+      .div4{
+          background: linear-gradient(to right,lightgreen,green,blue);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+      }
+      .grid-box {
+        display: grid;
+        justify-content: center;
+        align-items: center;
+        margin-top: 10px;
+        gap: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grid-box">
+      <div class="div1">
+        <span>Red to Yellow</span>
+      </div>
+      <div class="div2">
+        <span>Blue to Purple</span>
+      </div>
+      <div class="div3">
+        <span>Green Radial</span>
+      </div>
+      <div class="div4">
+        Rainbow Gradient Text
+      </div>  
+         
+    </div>
+  </body>
+</html>

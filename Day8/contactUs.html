@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="contactUs.css" />
+  </head>
+  <body>
+    <div
+      style="
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      "
+    >
+      <form class="contact-form">
+        <div class="contact-us">Contact Us</div>
+        <div class="user-name">
+          <div class="fname">
+            <label for="fname">First Name * </label>
+            <input
+              type="text"
+              class="name"
+              placeholder="Enter First Name"
+              style="width: 225px"
+            />
+          </div>
+          <div class="lname">
+            <label for="lname">Last Name *</label>
+            <input
+              type="text"
+              class="name"
+              placeholder="Enter Last Name"
+              style="width: 225px"
+            />
+          </div>
+        </div>
+        <label for="">Email Address *</label>
+        <div class="">
+          <input type="email" class="em" placeholder="Enter Your gmail" />
+        </div>
+        <lebal for="q">Query Type *</lebal>
+        <div class="query">
+          <div class="query-type">
+            <input type="radio" name="q" id="q" />General Enquiry
+          </div>
+          <div class="query-type">
+            <input type="radio" name="q" id="q" />Support Request
+          </div>
+        </div>
+        <span> Message *</span> <br>
+        <textarea class="msg"></textarea>
+        <input type="checkbox" />
+        <span>I consent to being connected by the team *</span>
+        <button type="submit" class="submit">Submit</button>
+      </form>
+    </div>
+  </body>
+</html>
